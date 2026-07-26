@@ -1,0 +1,7 @@
+employee_id,employee_name,personal_email,cell_number,cnic,status,date_of_joining
+E001,Ahmed Raza,ahmed.raza.personal@gmail.com,0300-1111111,35202-1234567-1,active,2024-01-10
+E002,Sara Khan,sara.khan@yahoo.com,03019876543,,active,2024-03-15
+E003,Muhammad Bilal,m.bilal@techabout.com,0321-1112222,35202-7654321-9,active,2023-11-01
+E004,Ayesha Ch,ayesha.ch@gmail.com,0333-4445566,,active,2025-02-20
+E005,Hina Farooq (Old),hina.f@outlook.com,03451230000,,left,2022-05-01
+E006,Hina Farooq (New),hina.f@outlook.com,03451239999,,active,2024-08-01

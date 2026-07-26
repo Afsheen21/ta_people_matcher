@@ -1,0 +1,9 @@
+applicant_id,full_name,email,phone,cnic,city,role,applied_on
+A001,Ahmed Raza,ahmed.raza@gmail.com,0300-1234567,35202-1234567-1,Lahore,Junior Data Scientist,2026-06-01
+A002,Sara Khan,sara.khan@yahoo.com,+92 301 9876543,,Lahore,ML Engineer,2026-06-02
+A003,Muhammad Bilal,bilal.dev@gmail.com,03211112222,35202-7654321-9,Karachi,Python Developer,2026-06-03
+A004,Ayesha Malik,,0333-4445566,,Lahore,Data Scientist,2026-06-04
+A005,Ahmad Raza,ahmed.raza@gmail.com,0300 1234567,35202-1234567-1,Lahore,Junior Data Scientist,2026-06-05
+A006,Hina Farooq,hina.f@outlook.com,03451239876,,Islamabad,ML Engineer,2026-06-06
+A007,Bilal Muhammad,bilal.dev2@gmail.com,,,Karachi,Python Developer,2026-06-07
+A008,Unknown Person,noone@example.com,0000000000,,Lahore,Data Scientist,2026-06-08
