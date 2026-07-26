@@ -1,2 +1,0 @@
-applicant_id,candidate_employee_ids,reason
-A006,E005;E006,"exact email match, but 2 different employee records share this value"

@@ -1,6 +1,0 @@
-applicant_id,employee_id,confidence,reason
-A001,E001,high,exact CNIC match
-A002,E002,high,exact email match
-A003,E003,high,exact CNIC match
-A004,E004,medium,exact phone match
-A005,E001,high,exact CNIC match
